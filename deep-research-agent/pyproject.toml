@@ -1,0 +1,26 @@
+[project]
+name = "deep-research-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "pragyann007", email = "pragyanthapaliya027@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "colorama>=0.4.6",
+    "langchain>=1.5.2",
+    "langchain-community>=0.4.2",
+    "langchain-google-genai>=4.5.3",
+    "langchain-tavily>=0.2.18",
+    "langgraph>=1.2.24",
+    "langgraph-cli[inmem]>=0.4.44",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+deep-research-agent = "deep_research_agent:main"
+
+
+[tool.uv]
+package = false
